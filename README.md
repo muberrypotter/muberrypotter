@@ -1,4 +1,4 @@
-### Merhaba, ben Müberra 👋
+### Merhaba, ben Müberra 👋🏻
 Yazılım geliştirme, siber güvenlik ve donanım entegrasyonu alanlarında kendini geliştiren bir öğrenciyim. Akademik ve Ar-Ge odaklı projeler üreterek teorik bilgiyi gerçek dünya çözümlerine dönüştürmeye odaklanıyorum.
 #### 🚀 Neler Yapıyorum?
 
